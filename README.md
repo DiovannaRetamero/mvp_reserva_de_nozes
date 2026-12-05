@@ -1,13 +1,17 @@
 # MVP Financeiro - Reserva de Nozes
 
 RESERVA DE NOZES: DESENVOLVIMENTO DE UM APLICATIVO MOBILE PARA GESTÃO DE METAS FINANCEIRAS PESSOAIS
+
 Autora e desenvolvedora: Diovanna Katiussi Retamero Araújo
+
 Orientador: Prof. Me. Antonio Pires de Almeida Junior
+
 Unigran EAD, curso de Engenharia de Software
 
 ## Sobre o projeto
 
 A baixa utilização de aplicativos de gestão financeira, aliada aos índices de endividamento e inadimplência apresentados na contextualização, indica a necessidade de soluções que ajudem o usuário a organizar suas finanças, considerando também a importância da reserva de emergência.
+
 Assim, o aplicativo proposto, denominado Reserva de Nozes, organiza o planejamento em torno de metas, chamadas de caixinhas, e de uma Reserva de Emergência dimensionada automaticamente em três vezes a renda mensal informada pelo usuário. Cada caixinha acumula um saldo líquido, resultante dos aportes e das retiradas registrados pelo usuário, e seu progresso em relação ao valor-alvo é comunicado por faixas de prazo (Urgente, Atenção e Tranquilo) e por um indicador visual temático. Para reduzir o esforço de uso, o projeto das interfaces considera critérios de usabilidade e adota elementos lúdicos moderados, como a barra de progresso temática baseada em castanhas, no escopo definido para o MVP, sem sistema de pontuação, desafios ou recompensas.
 
 ## Funcionalidades
@@ -24,6 +28,7 @@ Assim, o aplicativo proposto, denominado Reserva de Nozes, organiza o planejamen
 ## Tecnologias e ferramentas utilizadas
 
 Para o desenvolvimento do aplicativo, foi selecionado um conjunto de tecnologias que atendesse ao escopo do MVP com baixa complexidade de configuração. A interface foi construída com o framework Flutter (3.47.1) e a linguagem Dart (3.13.1), que permitem desenvolver aplicações móveis a partir de uma única base de código, e a gerência de estado foi realizada com o Riverpod.
+
 No back-end, utilizou-se o Firebase: o Firebase Authentication ficou responsável pelo cadastro e pela autenticação dos usuários, e o Cloud Firestore, banco de dados não relacional, pelo armazenamento das informações. Nele, os dados de cada usuário são organizados sob a coleção raiz identificada pelo seu próprio código de usuário, e as regras de segurança do Firestore restringem a leitura e a escrita ao usuário autenticado proprietário dos dados.
 
 ## Estrutura do projeto
